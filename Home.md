@@ -27,5 +27,5 @@ Apos executar o comando, verifique no Visual Studio se a fonte "SoftPayments" fo
 
 **Imagem de exemplo:**
 
-![](https://imgur.com/a/lQmsW6G)
+![](https://i.imgur.com/je6EPT3.png)
 
